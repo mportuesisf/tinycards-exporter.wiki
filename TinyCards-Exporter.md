@@ -8,7 +8,9 @@ For more information about the TinyCards shutdown and how to export your data,
 see the [announcement on the TinyCards website](https://support.duolingo.com/hc/en-us/articles/360043909772-Tinycards-Announcement).
 
 ## Downloading the App
-You can download the app from the Releases page.  Currently, the app is available for Windows 10.  On other platforms, if you are comfortable running Python scripts you can clone the github repo and run the script directly.
+[TinyCards Exporter Windows EXE download](dist/tcexport-gui.exe "Windows 10 download")
+
+Currently, the app is available for Windows 10.  On other platforms, if you are comfortable running Python scripts you can [clone the github repo](https://github.com/mportuesisf/tinycards-exporter) and run the script directly.
 
 ## Using the App
 After downloading the app, double-click the desktop icon to launch.
