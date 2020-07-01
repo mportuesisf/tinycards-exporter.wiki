@@ -11,4 +11,34 @@ see the [announcement on the TinyCards website](https://support.duolingo.com/hc/
 You can download the app from the Releases page.  Currently, the app is available for Windows 10.  On other platforms, if you are comfortable running Python scripts you can clone the github repo and run the script directly.
 
 ## Using the App
+After downloading the app, double-click the desktop icon to launch.
 
+![Launch icon from Desktop](images/fig_1.jpg)
+
+The application window appears.  At the **Input file:** blank, click the **Choose...** button to locate the TinyCards export file.
+
+![Main application window](images/fig_2.jpg)
+
+A file browser appears. Navigate to the folder containing your TinyCards export.  Choose the `decks.csv` file in that folder.
+
+![File chooser](images/fig_3.jpg)
+
+Near the **Output file:** blank, click the **Choose...** button.  Enter or choose a file to hold the results of the conversion.
+
+Once you have selected input and output files, Click the **Convert** button to perform the conversion.
+
+![Convert button](images/fig_4.jpg)
+
+The application converts the files and notifies you when the conversion is complete.
+
+![Conversion complete](images/fig_5.jpg)
+
+## About the conversion
+
+The output file is written in CSV format and contains the cards from all your TinyCards decks.  You can import this file into Anki or another flashcard app of your choice.
+
+ * Column 1 contains the card front.
+ * Column 2 contains the card back.
+ * Column 3 is a tag, formed from the title of the TinyCards deck this card belonged to.
+
+Cards with images or audio are not supported.  Also, if a card has additional "facts" attached, the facts are not transferred over.
