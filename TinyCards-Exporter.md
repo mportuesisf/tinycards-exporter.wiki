@@ -14,6 +14,10 @@ Currently, the app is available for Windows 10.  On other platforms, if you are 
 
 Because it is not a signed binary, Windows will warn you that the app is potentially dangerous.  You will need to override the security warning in order to run the app.
 
+## Before You Begin
+
+First, obtain a copy of your TinyCards data through [Duolingo's Drive-Thru Portal](https://support.duolingo.com/hc/en-us/articles/360043909772-Tinycards-Announcement)  The announcement page has step-by-step instructions.
+
 ## Using the App
 After downloading the app, double-click the desktop icon to launch.
 
