@@ -16,7 +16,7 @@ Because it is not a signed binary, Windows will warn you that the app is potenti
 
 ## Before You Begin
 
-First, obtain a copy of your TinyCards data through [Duolingo's Drive-Thru Portal](https://drive-thru.duolingo.com/) If you need instructions, their [announcement page](https://support.duolingo.com/hc/en-us/articles/360043909772-Tinycards-Announcement) has step-by-step instructions.
+First, obtain a copy of your TinyCards data through [Duolingo's Drive-Thru Portal](https://drive-thru.duolingo.com/). If you need instructions, their [announcement page](https://support.duolingo.com/hc/en-us/articles/360043909772-Tinycards-Announcement) has a step-by-step how-to.
 
 ## Using the App
 After downloading the app, double-click the desktop icon to launch.
