@@ -8,11 +8,11 @@ For more information about the TinyCards shutdown and how to export your data,
 see the [announcement on the TinyCards website](https://support.duolingo.com/hc/en-us/articles/360043909772-Tinycards-Announcement).
 
 ## Downloading the App
-[TinyCards Exporter Windows EXE download](dist/tcexport-gui.exe "Windows 10 download")
+ * [TinyCards Exporter Windows EXE download (version 1.0.1)](dist/tcexport-gui.exe "Windows 10 download")
 
 Currently, the app is available for Windows 10.  On other platforms, if you are comfortable running Python scripts you can [clone the github repo](https://github.com/mportuesisf/tinycards-exporter) and run the script directly.
 
-Because it is not a signed binary, Windows will warn you that the app is potentially dangerous.  You will need to override the security warning in order to run the app.
+Because it is not a signed binary, Windows will warn you that the app is potentially dangerous.  You will need to override the security warning in order to run the app.  If this makes you uncomfortable, you can run it in [Windows Sandbox](https://www.pcmag.com/how-to/how-to-safely-run-software-with-windows-10-sandbox) if you have Windows 10 Pro or Enterprise editions.
 
 ## Before You Begin
 
@@ -50,3 +50,8 @@ The output file is written in CSV format and contains the cards from all your Ti
  * Column 3 is a tag, formed from the title of the TinyCards deck this card belonged to.
 
 Cards with images or audio are not supported.  Also, if a card has additional "facts" attached, the facts are not transferred over.
+
+## Version History
+
+ * 1.0.1 (04-July-2020): Fix issue with cards that contain the text "Front" and "Back" in the card face.  These lines were omitted in the converted output.
+ * 1.0: Original release.
