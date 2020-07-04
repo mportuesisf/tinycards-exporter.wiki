@@ -12,7 +12,7 @@ see the [announcement on the TinyCards website](https://support.duolingo.com/hc/
 
 Currently, the app is available for Windows 10.  On other platforms, if you are comfortable running Python scripts you can [clone the github repo](https://github.com/mportuesisf/tinycards-exporter) and run the script directly.
 
-Because it is not a signed binary, Windows will warn you that the app is potentially dangerous.  You will need to override the security warning in order to run the app.  If this makes you uncomfortable, you can run it in [Windows Sandbox](https://www.pcmag.com/how-to/how-to-safely-run-software-with-windows-10-sandbox) if you have Windows 10 Pro or Enterprise editions.
+Because it is not a signed binary, Windows will warn you that the app is potentially dangerous.  You will need to override the security warning by clicking "Run Anyway" in order to run the app.  If this makes you uncomfortable, you can run it in [Windows Sandbox](https://www.pcmag.com/how-to/how-to-safely-run-software-with-windows-10-sandbox) if you have Windows 10 Pro or Enterprise editions.
 
 ## Before You Begin
 
